@@ -1,0 +1,5 @@
+train: /root/datasets/darkface/images/train/
+val: /root/datasets/darkface/images/val/ 
+
+nc: 1
+names: ['face']

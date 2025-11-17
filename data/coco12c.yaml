@@ -1,0 +1,21 @@
+# coco_12class.yaml
+train: /root/datasets/coco12c/images/train/
+val: /root/datasets/coco12c/images/val/
+target: /root/datasets/ExDark/images/train/
+
+# number of classes
+nc: 12
+
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: motorcycle
+  4: bus
+  5: boat
+  6: cat
+  7: dog
+  8: bottle
+  9: cup
+  10: chair
+  11: dining table

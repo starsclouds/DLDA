@@ -1,0 +1,5 @@
+train: /root/datasets/WiderFace/images/train/
+val: /root/datasets/WiderFace/images/val/ 
+
+nc: 1
+names: ['face']

@@ -1,0 +1,19 @@
+train: /root/datasets/ExDark/images/train/ # train images (relative to 'path') 4 images
+val: /root/datasets/ExDark/images/val/ # val images (relative to 'path') 4 images
+# test: /root/datasets/coco8/train.txt # test images (optional)
+
+nc: 12
+ 
+names:
+  0: Bicycle
+  1: Boat
+  2: Bottle
+  3: Bus
+  4: Car
+  5: Cat
+  6: Chair
+  7: Cup
+  8: Dog
+  9: Motorbike
+  10: People
+  11: Table
